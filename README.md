@@ -1,4 +1,4 @@
-# MT Kanban — Frontend
+# MT Kanban - Frontend
 
 Next.js 16 frontend (and backend-for-frontend) for MT Kanban, a multi-tenant Kanban app where each workspace lives on its own subdomain.
 
